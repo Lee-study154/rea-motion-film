@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "videos": [
+    {
+      "file": "REA-film-4K60.mp4",
+      "width": 3840,
+      "height": 2160,
+      "fps": 60,
+      "frames": 1620,
+      "seconds": 27,
+      "sha256": "b6bb91065749c3baae90c0cc1fda2821722536668aada609064e24cc7a347253",
+      "audioPacketsUnchanged": true,
+      "fullDecode": true
+    },
+    {
+      "file": "REA-film-1080p60.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60,
+      "frames": 1620,
+      "seconds": 27,
+      "sha256": "64c7b3553f298bff2374eebc92ad064425f98855290bfe93f960e808ffdfddde",
+      "audioPacketsUnchanged": true,
+      "fullDecode": true
+    }
+  ],
+  "coverUnchanged": true,
+  "sourceChanges": "Only portable relative asset paths",
+  "upstreamMotionExactMatch": true,
+  "gif": {
+    "size": [
+      960,
+      540
+    ],
+    "frames": 170,
+    "durationMs": 8500,
+    "uniqueFrames": 170,
+    "bytes": 5025092
+  }
+}

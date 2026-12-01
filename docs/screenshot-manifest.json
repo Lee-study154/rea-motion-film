@@ -1,0 +1,26 @@
+[
+  {
+    "file": "assets/screens/rea-notion-case-live.png",
+    "sha256": "644209f642272b9147bc81f1b20164a8427a262cb62a56480f7cbeed513e22d6",
+    "source": "https://github.com/morluto/rea / https://rea.tools",
+    "captureRecorded": "2026-10-19"
+  },
+  {
+    "file": "assets/screens/rea-hopper-official.png",
+    "sha256": "144e207c9ca57f61a311210a0d679c55d36f6614cbf4d15b7b280a268389aa1d",
+    "source": "https://github.com/morluto/rea / https://rea.tools",
+    "captureRecorded": "2026-10-19"
+  },
+  {
+    "file": "assets/screens/rea-home-v2-live.png",
+    "sha256": "57abf2bab31b60b98b812a4524cbe43bcb2496eaa88a0cd53831832ad4df7293",
+    "source": "https://github.com/morluto/rea / https://rea.tools",
+    "captureRecorded": "2026-10-19"
+  },
+  {
+    "file": "assets/screens/rea-calculator-result-live.png",
+    "sha256": "dc16826c20125b5e0eb77d9984f8973660b5aaa0ba5d15be78320f8c7a52649b",
+    "source": "https://github.com/morluto/rea / https://rea.tools",
+    "captureRecorded": "2026-10-19"
+  }
+]

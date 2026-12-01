@@ -1,0 +1,40 @@
+/* Shot-specific score, using OneTake library curves. Global film times stay locked to Ava. */
+'use strict';
+window.STUDY = {
+  offset: 0, duration: 27,
+  rows: [
+    ['Locate the desktop package', 'Notion Desktop · Electron', 6.53, 7.0],
+    ['Follow the page-facing API', 'clipboard.write(data)', 7.0, 7.433333],
+    ['Trace the preload bridge', 'ipcRenderer.invoke', 7.433333, 7.9],
+    ['Inspect the main process', 'ipcMain.handle', 7.9, 8.3],
+    ['Read the clipboard payload', 'TEXT / HTML', 8.3, 8.666667],
+    ['Return to the source', 'rea.tools / showcase / notion', 8.666667, 9.0],
+  ],
+  nodes: [
+    ['01', 'Page API', 'clipboard.write(data)', 11.2],
+    ['02', 'Preload bridge', 'ipcRenderer.invoke', 11.466667],
+    ['03', 'Main process', 'ipcMain.handle', 11.733333],
+    ['04', 'System clipboard', 'clipboard.write(data)', 12.0],
+  ],
+  camera: [
+    {t: 0, x: 960, y: 550, zoom: 1.04},
+    {t: 4, x: 950, y: 550, zoom: 1.04, rot: -.006},
+    {t: 4.9, x: 952, y: 530, zoom: 1.06, rot: -.012},
+    {t: 5.6, x: 978, y: 520, zoom: 1.12, rot: .009, curve: OM.ease.sineInOut},
+    {t: 5.95, x: 978, y: 520, zoom: 1.12, rot: .009},
+    {t: 6.62, x: 960, y: 485, zoom: 1.12, curve: OM.ease.sineInOut},
+    {t: 6.95, x: 960, y: 485, zoom: 1.12},
+    {t: 7.35, x: 974, y: 475, zoom: 1.30, curve: OM.ease.sineInOut},
+    {t: 8.45, x: 974, y: 532, zoom: 1.30, curve: OM.ease.sineInOut},
+    {t: 9.13, x: 1000, y: 540, zoom: 1.13, curve: OM.ease.sineInOut},
+    {t: 9.266667, x: 1000, y: 540, zoom: 1.13},
+    {t: 9.9, x: 2650, y: 515, zoom: 1.02, curve: OM.ease.sineInOut},
+    {t: 10.7, x: 2650, y: 515, zoom: 1.02},
+    {t: 10.833333, x: 2650, y: 530, zoom: 1.02},
+    {t: 11.166667, x: 2660, y: 990, zoom: 1.10, curve: OM.ease.expoInOut},
+    {t: 12.2, x: 2660, y: 990, zoom: 1.10},
+    {t: 12.65, x: 2660, y: 1350, zoom: 1.12, curve: OM.ease.sineInOut},
+    {t: 13.5, x: 2660, y: 1350, zoom: 1.12},
+    ...(window.NativeSequence?.keys || []).filter(key => key.t > 13.5),
+  ].map(key => key.t >= 9.7 ? {...key,x:key.x-1690} : key),
+};
